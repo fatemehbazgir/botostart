@@ -1,0 +1,286 @@
+.banner{
+  width: auto;
+  margin: 30px;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.content-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.content-header h1 {
+  font-size: 28px;
+}
+.content-header h1:first-child {
+  margin-top: 80px;
+}
+.content-header p {
+  font-size: 14px;
+  text-indent: 0;
+}
+.image-header img {
+  width: 262px;
+  height: 262px;
+  margin-top: 50px;
+}
+.button-header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.register {
+  width: 204px;
+  height: 42px;
+  padding: 8px 38px 8px 38px;
+  font-weight: 700;
+  font-size: 16px;
+  position: absolute;
+  top: 600px;
+}
+main {
+  width: auto;
+  margin: 0;
+  margin-top: 170px;
+}
+.link {
+  width: 100%;
+  padding: 12px 10px;
+  border-radius: 1px;
+}
+.link ul {
+  padding: 0;
+}
+.link a {
+  padding: 12px 6px;
+  font-size: 10px;
+}
+.link-aside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: sticky;
+  z-index: 1;
+  top: 0;
+}
+.sidebar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+aside {
+  width: 100%;
+  height: 74px;
+  box-shadow: 1px 0px 4px 0px rgba(0, 0, 0, 0.16);
+  border-radius: 0;
+  padding: 10px 0;
+}
+
+.register-aside {
+  display: none;
+}
+
+.register-aside-responsive {
+  display: block;
+  width: 90px;
+  height: 36px;
+  border: none;
+  border-radius: 10px;
+  padding: 8px 0;
+  background: rgba(138, 110, 248, 1);
+  box-shadow: 0px 0px 5.9px 0px rgba(99, 8, 253, 0.5) inset;
+  font-weight: 700;
+  font-size: 13px;
+  margin-right: 18px;
+}
+#title-aside {
+  display: none;
+}
+
+.content-aside {
+  font-size: 8px;
+  padding: 0;
+}
+
+.right-content h2:first-child {
+  color: rgba(0, 0, 0, 0.6);
+  margin-bottom: 15px;
+}
+.right-content {
+  margin-left: 35px;
+}
+
+.left-content h2:first-child {
+  color: rgba(0, 0, 0, 0.6);
+  text-decoration: line-through solid rgba(0, 0, 0, 0.6);
+  margin-bottom: 15px;
+}
+
+.register-aside-responsive a {
+  color: rgba(255, 255, 255, 1);
+  text-decoration: none;
+  font-family: Vazirmatn-Regular;
+}
+.why-bootcamp {
+  width: auto;
+  margin: 20px 30px;
+  height: 260px;
+  position: absolute;
+  top: 867px;
+}
+
+.why-bootcamp h2 {
+  font-family: YekanBakhBold;
+  font-weight: 700;
+  font-size: 20px;
+}
+.why-bootcamp p {
+  font-size: 15px;
+}
+
+.advantages {
+  width: auto;
+  top: 1500px;
+  margin: 0 auto;
+}
+.advantages-title {
+  margin-top: 80px;
+  font-size: 20px;
+}
+.advantages-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 4px;
+}
+.advantages-cards .card {
+  width: 190px;
+  height: 223px;
+}
+.advantages-cards .card img {
+  width: 50px;
+  height: 51px;
+  margin: 14px 16px 18px;
+}
+
+.general-program {
+  width: auto;
+  height: 750px;
+  margin-top: 1770px;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.general-program-title {
+  font-size: 20px;
+  text-align: center;
+}
+
+.accordion {
+  position: relative;
+  transform: rotate(-90deg);
+  left: -234px;
+  top: 195px;
+}
+.topic {
+  width: 100%;
+  height: 709px;
+  margin-top: 180px;
+}
+.topic-dec {
+  width: 290px;
+  height: 235px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 1);
+  margin: auto;
+}
+.topic-menu {
+  width: 290px;
+  height: 63px;
+}
+.topic-menu p {
+  font-size: 18px;
+}
+.mentoring {
+  width: auto;
+  height: 534px;
+}
+
+.mentoring-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+.mentor-title {
+  font-size: 20px;
+  text-align: center;
+}
+.image-mentor img:first-child {
+  position: absolute;
+  top: 146px;
+  right: 267px;
+}
+.image-mentor img:nth-child(2) {
+  position: absolute;
+  top: 225px;
+  right: 111px;
+}
+.image-mentor img:last-child {
+  width: 260px;
+  height: 290px;
+  position: relative;
+}
+
+.about-mentor {
+  width: auto;
+  height: 270px;
+}
+.about-mentor h2 {
+  font-size: 24px;
+  margin-bottom: 15px;
+  margin-top: 60px;
+}
+.about-mentor h3 {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+.about-mentor p {
+  line-height: 35px;
+  font-size: 14px;
+}
+.questions {
+  width: auto;
+  margin: auto;
+  margin-top: 200px;
+  text-align: center;
+}
+.title-questions {
+  font-size: 20px;
+  margin-top: 350px;
+}
+
+.title-question-box img:first-child {
+  width: 15px;
+  height: 16px;
+}
+.title-question-box h2 {
+  font-weight: 600;
+  font-size: 10px;
+}
+.title-question-box img:last-child {
+  width: 16px;
+  height: 16px;
+}
+.description-question-box {
+  width: auto;
+  height: 140px;
+  margin: 0 10px;
+  font-size: 11px;
+}

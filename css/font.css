@@ -1,0 +1,20 @@
+@font-face {
+  font-family: YekanBakhBold;
+  src: url(../fonts/YekanBakhBold.woff) format("woff");
+}
+@font-face {
+  font-family: YekanBakhHeavy;
+  src: url(../fonts/YekanBakhHeavy.woff) format("woff");
+}
+@font-face {
+  font-family: YekanBakhMedium;
+  src: url(../fonts/YekanBakhMedium.woff) format("woff");
+}
+@font-face {
+  font-family: "Vazirmatn-Regular";
+  src: url("../fonts/Vazirmatn-Regular.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Vazirmatn-Bold";
+  src: url("../fonts/Vazirmatn-Bold.woff2") format("woff2");
+}
